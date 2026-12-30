@@ -36,13 +36,22 @@ experience:
   #       * Modelling
   #       * Deploying
         
+  - title: Senior Software Product Support Engineer (Autopilot)
+    company: Tesla
+    company_url: https://www.tesla.com/
+    company_logo: tesla_logo
+    location: Amsterdam, Netherlands
+    date_start: '2026-09-01'
+    date_end: ''
+    description: Product support for Autopilot in Service Engineering EMEA.
+
   - title: Senior Software Tech Lead, AD/ADAS Scene Understanding
     company: Ampère (by Renault Group)
     company_url: ''
     company_logo: renault_software_factory_logo
     location: Paris, France
     date_start: '2025-01-01'
-    date_end: ''
+    date_end: '2026-08-31'
 
   - title: AD/ADAS Software Engineer
     company: Ampère (by Renault Group)
@@ -50,7 +59,7 @@ experience:
     company_logo: renault_software_factory_logo
     location: Paris, France
     date_start: '2021-12-01'
-    date_end: ''
+    date_end: '2026-08-31'
 #    description: Taught electronic engineering and researched semiconductor physics.
         
   - title: Research Engineer | PhD Student
