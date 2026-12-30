@@ -1,36 +1,24 @@
 ---
-title: Closing my chapter at Renault Group and Ampere
-subtitle: ""
+title: "Closing my chapter at Renault Group and Ampere"
+
+event: Career Milestone
+event_url: ''
 
 summary: After 8 years, I closed my chapter at Renault Group and Ampere in August 2026.
+abstract: "After 8 years, I closed my chapter at Renault Group and Ampere in August 2026."
 
-projects: []
+date: '2026-08-31T00:00:00Z'
+date_end: '2026-08-31T00:00:00Z'
+all_day: true
 
-date: "2026-10-21T00:00:00Z"
-
-lastmod: "2026-10-21T00:00:00Z"
-
-draft: false
-
-featured: false
-
-image:
-  caption: ""
-  focal_point: Smart
-  placement: 2
-  preview_only: false
+publishDate: '2026-08-31T00:00:00Z'
 
 authors:
-- admin
+  - admin
 
-tags:
-- Career
-- ADAS
-- Renault
-- Ampere
+tags: ["career", "ADAS", "Renault", "Ampere"]
 
-categories:
-- Career
+featured: false
 ---
 
 After 8 years, I closed my chapter at Renault Group and Ampere this past August. I learned a lot from the team, and we achieved a lot together. The biggest highlight is seeing our software enabling active safety and comfort ADAS on cars on the road today, including the R5 and Alpine cars.
