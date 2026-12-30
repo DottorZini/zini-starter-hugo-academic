@@ -7,10 +7,10 @@ widget: pages
 headless: true
 
 # Hide this section from the homepage.
-active: false
+active: true
 
 # Order that this section appears on the page.
-weight: 60
+weight: 55
 
 title: Recent Posts
 subtitle:
