@@ -6,14 +6,12 @@ title: Federico Camarda
 superuser: true
 
 # Role/position/tagline
-role: Senior Software Tech Lead, AD/ADAS Scene Understanding | PhD in Automation and Robotics
+role: Senior Software Product Support Engineer (Autopilot) | PhD in Automation and Robotics
 
 # Organizations/Affiliations to show in About widget
 organizations:
-- name: Ampere
-  url: https://www.ampere.cars/
-- name: Renault Group
-  url: https://www.renault.com/
+- name: Tesla
+  url: https://www.tesla.com/
 
 # Short bio (displayed in user profile at end of posts)
 bio: My work and research aim is to make vehicles smarter and safer.
@@ -69,7 +67,7 @@ email: ""
 highlight_name: true
 ---
 
-Since 2017, I work and research for making vehicles smarter and safer. Today, as Senior Software Tech Lead for AD/ADAS Scene Understanding, I lead the design, implementation and validation of algorithms for road scene understanding in ADAS software of Renault vehicles. I obtained a PhD in Automation and Robotics from Université de Technologie de Compiègne in partnership with Renault Group.
+Since 2017, I work and research for making vehicles smarter and safer. I am a Senior Software Product Support Engineer (Autopilot) at Tesla, Service Engineering EMEA, in Amsterdam. I obtained a PhD in Automation and Robotics from Université de Technologie de Compiègne in partnership with Renault Group.
 
 {{< icon name="book-open" pack="fas" >}} [Read my full story →](/bio)
 
